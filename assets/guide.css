@@ -1,0 +1,106 @@
+/* Shared blocks for the FAQ and guide pages: the "get the app" box and the
+   related questions list. The pages define --panel, --text, --link,
+   --link-hover and --border in their own <style>; the fallbacks below match. */
+
+.get-app {
+    margin-top: 28px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    background: var(--panel, #1d1d1f);
+    border: 1px solid var(--border, rgba(255, 255, 255, 0.12));
+    border-radius: 14px;
+    padding: 20px;
+}
+
+.get-app-icon {
+    flex: none;
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+}
+
+.get-app-title {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.get-app-text {
+    color: #a1a1a6;
+    font-size: 15px;
+    margin-bottom: 14px;
+}
+
+.get-app-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    align-items: center;
+}
+
+.get-app-primary {
+    background: #5a6270;
+    color: #fff;
+    padding: 9px 18px;
+    border-radius: 980px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: background 0.2s ease;
+}
+
+.get-app-primary:hover {
+    background: #697382;
+}
+
+.get-app-secondary {
+    color: var(--link, #c7cfdb);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.get-app-secondary:hover {
+    color: var(--link-hover, #e0e5ed);
+    text-decoration: underline;
+}
+
+.related {
+    margin-top: 36px;
+}
+
+.related h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.related ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--border, rgba(255, 255, 255, 0.12));
+}
+
+.related li {
+    margin: 0;
+    border-bottom: 1px solid var(--border, rgba(255, 255, 255, 0.12));
+}
+
+.related a {
+    display: block;
+    padding: 12px 0;
+    color: var(--link, #c7cfdb);
+    text-decoration: none;
+}
+
+.related a:hover {
+    color: var(--link-hover, #e0e5ed);
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .get-app {
+        flex-direction: column;
+    }
+}
